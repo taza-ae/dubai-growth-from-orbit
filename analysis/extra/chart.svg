@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="773" viewBox="0 0 1040 773" role="img" aria-labelledby="title desc">
+<title id="title">How many squares pass both tests twice?</title><desc id="desc">The same squares compared using two single years and two sets of three-year medians.</desc>
+<rect width="100%" height="100%" fill="#fcfaf5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43" font-size="17" fill="#006d68" text-anchor="start" font-weight="700">DUBAI     /     303 SQUARES WITH AT LEAST 1 HA MORE BUILT SURFACE</text>
+<text x="44.00" y="95" font-size="37" fill="#132f3a" text-anchor="start" font-weight="700">How many squares pass both tests twice?</text>
+<text x="44.00" y="133" font-size="21" fill="#465e68" text-anchor="start" font-weight="400">The same squares compared using two single years and two sets of three-year medians.</text>
+<text x="44.00" y="195" font-size="23" fill="#132f3a" text-anchor="start" font-weight="700">2015 and 2020</text>
+<text x="996.00" y="195" font-size="23" fill="#132f3a" text-anchor="end" font-weight="700">2014–16 and 2019–21</text>
+<text x="44.00" y="235" font-size="22" fill="#006d68" text-anchor="start" font-weight="700">113 passed both</text>
+<text x="996.00" y="235" font-size="22" fill="#006d68" text-anchor="end" font-weight="700">92 passed both</text>
+<text x="44.00" y="269" font-size="21" fill="#132f3a" text-anchor="start" font-weight="400">tests originally</text>
+<text x="996.00" y="269" font-size="21" fill="#132f3a" text-anchor="end" font-weight="400">with medians</text>
+<path d="M245 211.00 C520 211.00 520 211.00 795 211.00 v94.08 C520 305.08 520 305.08 245 305.08 Z" fill="#006d68"/>
+<path d="M245 412.52 C520 412.52 520 412.52 795 412.52 v203.84 C520 616.36 520 616.36 245 616.36 Z" fill="#d8e3e3"/>
+<path d="M245 305.08 C520 305.08 520 380.04 795 380.04 v32.48 C520 412.52 520 337.56 245 337.56 Z" fill="#bb461e"/>
+<path d="M245 403.56 C520 403.56 520 305.08 795 305.08 v8.96 C520 314.04 520 412.52 245 412.52 Z" fill="#33588c"/>
+<text x="520.00" y="266" font-size="24" fill="white" text-anchor="middle" font-weight="700">84 passed both ways</text>
+<text x="520.00" y="524" font-size="22" fill="#132f3a" text-anchor="middle" font-weight="700">182 passed neither comparison</text>
+<text x="44.00" y="468" font-size="21" fill="#132f3a" text-anchor="start" font-weight="700">190 fell short</text>
+<text x="44.00" y="498" font-size="20" fill="#465e68" text-anchor="start" font-weight="400">on at least one test</text>
+<text x="996.00" y="444" font-size="21" fill="#132f3a" text-anchor="end" font-weight="700">211 fell short</text>
+<text x="996.00" y="474" font-size="20" fill="#465e68" text-anchor="end" font-weight="400">on at least one test</text>
+<rect x="245.00" y="636.00" width="19.00" height="19" fill="#bb461e"/>
+<text x="275.00" y="653" font-size="21" fill="#bb461e" text-anchor="start" font-weight="700">29 dropped out</text>
+<rect x="575.00" y="636.00" width="19.00" height="19" fill="#33588c"/>
+<text x="605.00" y="653" font-size="21" fill="#33588c" text-anchor="start" font-weight="700">8 joined</text>
+<text x="44.00" y="694" font-size="19" fill="#132f3a" text-anchor="start" font-weight="400">A square qualifies if mapped vegetation gains at least 1 ha and night radiance rises.</text>
+<rect x="44.00" y="716.00" width="952.00" height="1" fill="#cbd8d8"/>
+<text x="44.00" y="748" font-size="17" fill="#465e68" text-anchor="start" font-weight="400">Taza  /  European Commission JRC · GHSL R2023A, USGS Landsat, EOG VIIRS V2</text>
+<text x="996.00" y="748" font-size="19" fill="#006d68" text-anchor="end" font-weight="700">taza.ae</text>
+</g></svg>

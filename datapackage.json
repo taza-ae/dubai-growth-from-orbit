@@ -1,8 +1,8 @@
 {
   "name": "dubai-growth-from-orbit",
-  "title": "Did growing parts of Dubai get greener and brighter?",
-  "description": "Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020.",
-  "version": "1.0.0",
+  "title": "When Dubai built up, where did green cover and light grow together?",
+  "description": "Of 303 growing grid squares, 113 became brighter and added at least a hectare of vegetation. Smoothing the two endpoints reduced that count to 92.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/dubai-growth-from-orbit",
   "keywords": [
     "Dubai",

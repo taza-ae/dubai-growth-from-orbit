@@ -1,0 +1,61 @@
+[
+  {
+    "name": "sample-tests",
+    "path": "analysis/sample-tests.csv",
+    "rows": 9,
+    "columns": [
+      "sample",
+      "cells",
+      "green_min_ha",
+      "light_above",
+      "green",
+      "brighter",
+      "both",
+      "only_green",
+      "only_brighter",
+      "neither",
+      "both_pct",
+      "median_green_ha",
+      "median_radiance_change"
+    ],
+    "sha256": "e9c502d6e5e706c07c87e14ff83b64ff1d264a4ba25c3dcbbc28e6f88c3631f7",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/main/analysis/sample-tests.csv"
+  },
+  {
+    "name": "stability",
+    "path": "analysis/stability.csv",
+    "rows": 4,
+    "columns": [
+      "two_dates",
+      "cells",
+      "both",
+      "only_brighter",
+      "only_green",
+      "neither"
+    ],
+    "sha256": "5550859b235198f8c5b4e761bd458dc550cb20bc0e28e58bb94e5d6ad290c33e",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/main/analysis/stability.csv"
+  },
+  {
+    "name": "thresholds",
+    "path": "analysis/thresholds.csv",
+    "rows": 16,
+    "columns": [
+      "sample",
+      "cells",
+      "green_min_ha",
+      "light_above",
+      "green",
+      "brighter",
+      "both",
+      "only_green",
+      "only_brighter",
+      "neither",
+      "both_pct",
+      "median_green_ha",
+      "median_radiance_change"
+    ],
+    "sha256": "a1e8e2fbf8fd4ccacc4ff87e2f284dd8bad37c92548d6f2a4c989ae6044a9d5a",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/main/analysis/thresholds.csv"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "title": "When Dubai built up, where did green cover and light grow together?",
+  "description": "<p><strong>Of 303 growing grid squares, 113 became brighter and added at least a hectare of vegetation. Smoothing the two endpoints reduced that count to 92.</strong></p><p>Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020. In the same sample, 246 cells became brighter and 142 crossed the vegetation threshold. Lowering the green gain threshold to half a hectare puts 141 cells in both groups. Raising it to two hectares gives 82.</p><p>Match the same 1 km grid identifiers across the four tables. Keep cells with at least 99 hectares inside the study area and land share ≥0.90. Use 2020 minus 2015 for built surface (GHSL), dry-season vegetation area (Landsat NDVI &gt;0.20) and annual VIIRS radiance. Restrict to at least one additional hectare of built surface. Brighter means any positive radiance change. Aggregate by added built area and vary the vegetation threshold. The All row includes the other four bands.</p><p>The three signals can occur in different corners of a square. GHSL estimates interpolate between observations, light spills across boundaries and vegetation varies with the season. A positive change may be small. The top growth band has only seven cells. No causal link is implied.</p><p>This edition includes 5 core rows, 3 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-growth-from-orbit\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: European Commission JRC · USGS Landsat · EOG VIIRS. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "GHSL",
+    "Landsat",
+    "VIIRS",
+    "urban growth",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

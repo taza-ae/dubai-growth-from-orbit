@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Did growing parts of Dubai get greener and brighter?, v1.0.0. Source data: European Commission JRC · USGS Landsat · EOG VIIRS.
+> Taza (https://taza.ae), When Dubai built up, where did green cover and light grow together?, v1.1.0. Source data: European Commission JRC · USGS Landsat · EOG VIIRS.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

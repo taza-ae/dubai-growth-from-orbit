@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite this release and credit the original data providers listed in NOTICE.md."
 type: software
-title: "Did growing parts of Dubai get greener and brighter?"
-abstract: "Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020. The three signals can occur in different corners of a square. GHSL estimates interpolate between observations, light spills across boundaries and vegetation varies with the season. A positive change may be small. The top growth band has only seven cells. No causal link is implied. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+title: "When Dubai built up, where did green cover and light grow together?"
+abstract: "Of 303 growing grid squares, 113 became brighter and added at least a hectare of vegetation. Smoothing the two endpoints reduced that count to 92. Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020. The three signals can occur in different corners of a square. GHSL estimates interpolate between observations, light spills across boundaries and vegetation varies with the season. A positive change may be small. The top growth band has only seven cells. No causal link is implied. Code: MIT. Please see NOTICE.md for the separate terms for artwork and data."
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/taza-ae/dubai-growth-from-orbit"
 url: "https://github.com/taza-ae/dubai-growth-from-orbit"
