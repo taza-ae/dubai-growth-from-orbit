@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/dubai-from-space",
+    "revision": "9ffb5812b3eb086680a4c7961601af6eb6b03f72",
+    "path": "data/grid/built_ha_by_epoch.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/built_ha_by_epoch.csv",
+    "sha256": "7804647fe6e6de015cd8210b72cf855e2a23dc3dd2d2b8451b3d31687d69d71c"
+  },
+  {
+    "repository": "https://github.com/taza-ae/dubai-from-space",
+    "revision": "9ffb5812b3eb086680a4c7961601af6eb6b03f72",
+    "path": "data/grid/green_ha_by_year.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/green_ha_by_year.csv",
+    "sha256": "0d08d26cb4d5356080e1d1ffc46612f65da51dee11d586a29e9f458469657bdf"
+  },
+  {
+    "repository": "https://github.com/taza-ae/dubai-night-lights",
+    "revision": "07d2b2999b0aa4444827d6234b26b02a77fcb8fa",
+    "path": "data/grid/viirs_radiance_by_year.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/viirs_radiance_by_year.csv",
+    "sha256": "dd2673f3e876585484ffdaf719469920bbb5b7b1d5570c790d07d5a18f4e0574"
+  },
+  {
+    "repository": "https://github.com/taza-ae/dubai-night-lights",
+    "revision": "07d2b2999b0aa4444827d6234b26b02a77fcb8fa",
+    "path": "data/grid/cells.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/cells.csv",
+    "sha256": "edca9b6898a2959e82b9abcdad090101fabc01718d85ab1cd1f9a8dd90ff10cb"
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "name": "dubai-growth-from-orbit",
+  "title": "Did growing parts of Dubai get greener and brighter?",
+  "description": "Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-growth-from-orbit",
+  "keywords": [
+    "Dubai",
+    "GHSL",
+    "Landsat",
+    "VIIRS",
+    "urban growth"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-from-space",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/built_ha_by_epoch.csv"
+    },
+    {
+      "title": "dubai-from-space",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/green_ha_by_year.csv"
+    },
+    {
+      "title": "dubai-night-lights",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/viirs_radiance_by_year.csv"
+    },
+    {
+      "title": "dubai-night-lights",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/cells.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-growth-from-orbit",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:74a28680fb4147c283d9db963ef6b452231f9ff8d2170b8723ede2ae697054bb",
+      "schema": {
+        "fields": [
+          {
+            "name": "added_built_ha",
+            "type": "string",
+            "description": "Built gain band in hectares or All",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "cells",
+            "type": "integer",
+            "description": "Eligible cell count",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "greener",
+            "type": "integer",
+            "description": "Vegetation gain ≥1 ha",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "brighter",
+            "type": "integer",
+            "description": "Positive night radiance change",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "both",
+            "type": "integer",
+            "description": "Both conditions",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "both_pct",
+            "type": "number",
+            "description": "Both as % of eligible cells",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "both_half_ha",
+            "type": "integer",
+            "description": "Both with green gain ≥0.5 ha",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "both_two_ha",
+            "type": "integer",
+            "description": "Both with green gain ≥2 ha",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "median_green_change_ha",
+            "type": "number",
+            "description": "Median change in vegetation area, hectares",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

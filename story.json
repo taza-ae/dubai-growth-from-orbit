@@ -1,0 +1,56 @@
+{
+  "id": "dubai-growth-from-orbit",
+  "title": "Did growing parts of Dubai get greener and brighter?",
+  "edition": "1.0.0",
+  "coverage": "2015 and 2020",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-growth-from-orbit",
+  "credit": "Taza (https://taza.ae), Did growing parts of Dubai get greener and brighter?, v1.0.0. Source data: European Commission JRC · USGS Landsat · EOG VIIRS.",
+  "provider": "European Commission JRC · USGS Landsat · EOG VIIRS",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/dubai-growth-from-orbit/blob/v1.0.0/NOTICE.md",
+  "summary": "Of 303 predominantly land grid cells that gained at least a hectare of built surface, 113 also gained at least a hectare of vegetation and became brighter at night from 2015 to 2020.",
+  "context": "In the same sample, 246 cells became brighter and 142 crossed the vegetation threshold. Lowering the green gain threshold to half a hectare puts 141 cells in both groups. Raising it to two hectares gives 82.",
+  "limitations": "The three signals can occur in different corners of a square. GHSL estimates interpolate between observations, light spills across boundaries and vegetation varies with the season. A positive change may be small. The top growth band has only seven cells. No causal link is implied.",
+  "method": "Match the same 1 km grid identifiers across the four tables. Keep cells with at least 99 hectares inside the study area and land share ≥0.90. Use 2020 minus 2015 for built surface (GHSL), dry-season vegetation area (Landsat NDVI >0.20) and annual VIIRS radiance. Restrict to at least one additional hectare of built surface. Brighter means any positive radiance change. Aggregate by added built area and vary the vegetation threshold. The All row includes the other four bands.",
+  "summary_ar": "من بين ٣٠٣ مربعات زادت فيها المساحة المبنية هكتاراً على الأقل، زادت المساحة الخضراء هكتاراً على الأقل واشتد الضوء ليلاً في ١١٣ مربعاً بين ٢٠١٥ و٢٠٢٠.",
+  "rows": 5,
+  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/v1.0.0/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/v1.0.0/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/v1.0.0/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/v1.0.0/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/v1.0.0/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/embed.html",
+  "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/embed.html\" title=\"Did growing parts of Dubai get greener and brighter?\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
+  "inputs": [
+    {
+      "repository": "https://github.com/taza-ae/dubai-from-space",
+      "revision": "9ffb5812b3eb086680a4c7961601af6eb6b03f72",
+      "path": "data/grid/built_ha_by_epoch.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/built_ha_by_epoch.csv",
+      "sha256": "7804647fe6e6de015cd8210b72cf855e2a23dc3dd2d2b8451b3d31687d69d71c"
+    },
+    {
+      "repository": "https://github.com/taza-ae/dubai-from-space",
+      "revision": "9ffb5812b3eb086680a4c7961601af6eb6b03f72",
+      "path": "data/grid/green_ha_by_year.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-from-space/9ffb5812b3eb086680a4c7961601af6eb6b03f72/data/grid/green_ha_by_year.csv",
+      "sha256": "0d08d26cb4d5356080e1d1ffc46612f65da51dee11d586a29e9f458469657bdf"
+    },
+    {
+      "repository": "https://github.com/taza-ae/dubai-night-lights",
+      "revision": "07d2b2999b0aa4444827d6234b26b02a77fcb8fa",
+      "path": "data/grid/viirs_radiance_by_year.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/viirs_radiance_by_year.csv",
+      "sha256": "dd2673f3e876585484ffdaf719469920bbb5b7b1d5570c790d07d5a18f4e0574"
+    },
+    {
+      "repository": "https://github.com/taza-ae/dubai-night-lights",
+      "revision": "07d2b2999b0aa4444827d6234b26b02a77fcb8fa",
+      "path": "data/grid/cells.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-night-lights/07d2b2999b0aa4444827d6234b26b02a77fcb8fa/data/grid/cells.csv",
+      "sha256": "edca9b6898a2959e82b9abcdad090101fabc01718d85ab1cd1f9a8dd90ff10cb"
+    }
+  ]
+}
