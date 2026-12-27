@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth-from-orbit&utm_content=cover"><img src="cover.jpg" alt="Of 303 growing grid squares, 113 became brighter and added at least a hectare of vegetation. Smoothing the two endpoints reduced that count to 92." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-growth-from-orbit/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth-from-orbit&utm_content=cover"><img src="cover.jpg" alt="Of 303 growing grid squares, 113 became brighter and added at least a hectare of vegetation. Smoothing the two endpoints reduced that count to 92." width="100%"></a></p>
 
 # When Dubai built up, where did green cover and light grow together?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669088.svg)](https://doi.org/10.5281/zenodo.25669088) &nbsp; **2015 and 2020** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669088.svg)](https://doi.org/10.5281/zenodo.25669088) &nbsp; **2015 and 2020** · [Read the study on Taza](https://taza.ae/research/studies/dubai-growth-from-orbit/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
