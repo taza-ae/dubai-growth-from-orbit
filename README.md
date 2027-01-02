@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669088.svg)](https://doi.org/10.5281/zenodo.25669088) &nbsp; **2015 and 2020** · [Read the study on Taza](https://taza.ae/research/studies/dubai-growth-from-orbit/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-growth-from-orbit/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth-from-orbit) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **In the parts of Dubai where the built footprint grew by at least a hectare, brighter nights were common. Extra greenery was less certain.** Of the 303 one-kilometre squares in Taza’s main sample, 246 brightened between 2015 and 2020. Of those, 113 also gained at least one hectare of mapped vegetation.
 
@@ -145,12 +145,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [When Dubai built up, where did green cover and light grow together?](https://doi.org/10.5281/zenodo.25669088), 2015 and 2020. Data from European Commission JRC · USGS Landsat · EOG VIIRS.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-growth-from-orbit/), [When Dubai built up, where did green cover and light grow together?](https://doi.org/10.5281/zenodo.25669088), 2015 and 2020. Data from European Commission JRC · USGS Landsat · EOG VIIRS.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-growth-from-orbit/embed.html" title="Did growing parts of Dubai get greener and brighter?" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/dubai-growth-from-orbit/embed.html" title="Did growing parts of Dubai get greener and brighter?" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-growth-from-orbit/">Taza Research (taza.ae)</a> · When Dubai built up, where did green cover and light grow together?<br>Data from European Commission JRC · USGS Landsat · EOG VIIRS.</p>
 ```
 
 ## For data users
@@ -164,7 +165,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/dubai-growth-from-orbit/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/dubai-growth-from-orbit/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
